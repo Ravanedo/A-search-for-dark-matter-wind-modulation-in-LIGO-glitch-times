@@ -2,7 +2,6 @@
 This module converts GPS time to Julian Date (JD).
 """
 
-
 from astropy.time import Time
 
 
