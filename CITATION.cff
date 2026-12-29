@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite it as follows."
+title: "Code for: A search for dark-matter-wind modulation in LIGO glitch times"
+authors:
+  - family-names: Ravanedo
+    given-names: Federico Matias
+  - family-names: Álvarez
+    given-names: Ezequiel
+license: MIT
+url: "https://github.com/YOUR-USERNAME/YOUR-REPOSITORY"
